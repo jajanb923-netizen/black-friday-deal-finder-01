@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder 2026</title>
+<meta name="description" content="39 real Black Friday and Cyber Monday deals, each checked on Nov 27, 2026, with an honest signal for whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/">🐾 DealHound</a>
+  <p class="tagline">Sniffing out the real Black Friday bargains — no inflated “was” prices.</p>
+  <p class="stats" id="stats">Loading deals…</p>
+</header>
+
+<main id="view">
+  <section class="hero">
+    <h1>Black Friday 2026: the deals that are actually deals</h1>
+    <p>Every price below was checked on <strong>Friday, Nov 27, 2026</strong> at the store named
+    on the card, or in a deals source that names the store. Each deal carries an honest
+    verdict — <span class="signal signal-new-low">NEW LOW</span>,
+    <span class="signal signal-strong">STRONG DEAL</span> or
+    <span class="signal signal-routine">ROUTINE SALE</span> — with the evidence for it.</p>
+  </section>
+
+  <section class="picks" aria-label="Top picks">
+    <h2>🏆 Steepest cuts right now</h2>
+    <div class="pick-list" id="top-picks"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <div class="search-row">
+      <label class="search-label" for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try “airpods”, “TV”, “lego”… " autocomplete="off">
+    </div>
+    <div class="chip-row" id="category-chips" role="group" aria-label="Category"></div>
+    <div class="select-row">
+      <label>Store
+        <select id="store-filter"></select>
+      </label>
+      <label>Minimum discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Only show
+        <select id="signal-filter">
+          <option value="All">Every signal</option>
+          <option value="new-low">New lows only</option>
+          <option value="strong">Strong deals only</option>
+          <option value="routine">Routine sales only</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort-filter">
+          <option value="best">Best deals first</option>
+          <option value="discount">Biggest discount %</option>
+          <option value="savings">Biggest $ savings</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-count" id="result-count"></p>
+  </section>
+
+  <section class="grid" id="deal-grid" aria-live="polite"></section>
+
+  <section class="legend" aria-label="How the verdicts work">
+    <h2>How we judge “is it really a deal?”</h2>
+    <ul>
+      <li><span class="signal signal-new-low">NEW LOW</span> — a source calls it the lowest price ever, or the cut is 50%+ on a current model.</li>
+      <li><span class="signal signal-strong">STRONG DEAL</span> — 20%+ off a current model, beating the obvious alternatives (education price, gift-card offer, or the other store’s price).</li>
+      <li><span class="signal signal-routine">ROUTINE SALE</span> — under 20% off, or a better price exists elsewhere. Fine if you need it now.</li>
+      <li><span class="signal signal-inflated">INFLATED</span> — the “was” price was never really charged. No deal here carries it: where a store hid the usual price, we left the deal out instead of guessing one.</li>
+    </ul>
+    <p>Benchmarks: Adobe’s 2026 holiday forecast expects electronics discounts to peak at about 30% off on Cyber Monday and TV discounts at about 23% on Black Friday.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>DealHound</strong> — an independent deal finder built for Black Friday 2026.
+  Prices were checked Nov 27, 2026 and change during the sale; confirm the price at
+  checkout. Store links open the product’s listing at that store. DealHound is not
+  affiliated with Amazon, Best Buy, Target, Walmart, Costco or B&amp;H.</p>
+  <p>Sale windows: Amazon Black Friday Week Nov 19–30 · Best Buy Nov 19–28 · Target Nov 22–29 ·
+  Walmart Nov 23–29 · Costco Nov 27–30 · Cyber Monday Nov 30.</p>
+</footer>
+</body>
+</html>
